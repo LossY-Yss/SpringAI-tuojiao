@@ -1,0 +1,30 @@
+# Created by .ignore support plugin (hsz.mobi)
+### Example user template template
+### Example user template
+
+# IntelliJ project files
+.idea
+*.iml
+out
+gen
+target
+*.class
+
+*.log
+.settings
+.project
+logs
+job
+
+templates
+
+# IDE / 本地工具
+.workbuddy
+.vscode
+*.iml
+.idea
+
+# 临时文件
+.temp
+.DS_Store
+node_modules
